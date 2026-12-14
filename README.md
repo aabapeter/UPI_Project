@@ -141,8 +141,6 @@ Launch the interactive Tkinter Fraud & MDR Simulator:
 python upi_prediction_TK.py
 ```
 
-*(To explore the visual report, open `UPI Dashboard.pbix` in Power BI Desktop or view `UPI_Dashboard.pdf` directly.)*
-
 ---
 
 ## 📚 Data Sources
