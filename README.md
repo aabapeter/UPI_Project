@@ -55,7 +55,6 @@ UPI-Ecosystem-Intelligence-2027/
 ├── upi_analysis_pipeline.py
 ├── upi_prediction_TK.py
 ├── UPI Dashboard.pbix
-├── UPI_Dashboard.pdf
 └── README.md
 ```
 
