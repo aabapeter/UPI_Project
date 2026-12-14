@@ -1,0 +1,7 @@
+merchant_category_code,Total_Transactions,Fraud_Transactions,Fraud_Rate_Pct,Avg_Tx_Amount_INR,Total_Fraud_Loss_INR
+unknown,2914,2914,100.0,6199.45,18065208.1
+services,4873,604,12.39,6236.04,14770472.02
+retail,4934,574,11.63,6003.25,13858376.04
+utilities,4424,160,3.62,3588.49,939676.05
+entertainment,4559,145,3.18,3704.27,865061.56
+food,4689,148,3.16,3748.12,815525.01

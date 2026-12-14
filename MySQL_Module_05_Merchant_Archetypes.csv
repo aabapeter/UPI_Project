@@ -1,0 +1,8 @@
+Archetype_ID,Merchant_Segment,Monthly_UPI_Turnover_INR,Annual_UPI_Turnover_INR,Avg_Ticket_INR,Share_Tx_Above_2000_Pct,Applicable_Rule,Annual_MDR_Cost_INR,Pre_MDR_Annual_Profit_INR,Post_MDR_Annual_Profit_INR,Pre_MDR_Margin_Pct,Post_MDR_Margin_Pct,Profit_Erosion_Pct,Blended_MDR_Bps
+ARC_01,Micro Kirana / Street Vendor (P2PM),80000,960000,220,0.02,MDR_03 (P2PM Exempt <= Rs 1L/mo),0.0,76800.0,76800.0,8.0,8.0,0.0,0.0
+ARC_02,Small Supermarket / Pharmacy (Tier 2/3),600000,7200000,650,0.18,"MDR_05 (0.40% on > Rs 2,000)",5184.0,324000.0,318816.0,4.5,4.428,1.6,7.2
+ARC_03,Fuel Station / Utility Bill Desk (Essential),2500000,30000000,1800,0.35,"MDR_07 (Flat Rs 5 on > Rs 2,000)",15000.0,750000.0,735000.0,2.5,2.45,2.0,5.0
+ARC_04,Mid-Size Apparel / Electronics Retailer,3500000,42000000,3200,0.72,"MDR_05 / MDR_06 (0.40%, Cap Rs 300)",113702.4,2940000.0,2826297.6,7.0,6.729,3.87,27.07
+ARC_05,Large E-Commerce / Quick-Commerce Platform,50000000,600000000,1450,0.42,"MDR_05 (0.40% on > Rs 2,000)",1008000.0,21000000.0,19992000.0,3.5,3.332,4.8,16.8
+ARC_06,Luxury Jewellery / Auto Dealership,20000000,240000000,95000,0.98,MDR_06 (0.40% Capped at Rs 300/tx),742736.84,14400000.0,13657263.16,6.0,5.691,5.16,30.95
+ARC_07,SEBI Stockbroker / Mutual Fund Distributor,40000000,480000000,25000,0.9,MDR_08 (0.02% Capped at Rs 300),96000.0,57600000.0,57504000.0,12.0,11.98,0.17,2.0

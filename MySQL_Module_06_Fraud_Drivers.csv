@@ -1,0 +1,9 @@
+Signal_Code,Behavioral_Risk_Driver,Fraud_Tx_Triggered,Fraud_Prevalence_Pct,Legit_Prevalence_Pct
+unusual_transaction_amount_flag,Unusual Transaction Amount Flag,3060,67.33,0.0
+time_pressure_indicators,Time-Pressure Social Engineering,2315,50.94,0.0
+unusual_device_flag,Unusual / New Device Flag,1490,32.78,0.0
+unusual_ip_flag,Unusual IP Address Flag,1449,31.88,0.0
+unusual_location_flag,Unusual Geo-Location Flag,1449,31.88,0.0
+has_url_referrer,External URL Referrer Link,757,16.66,0.0
+has_request_description,Collect Request Description Text,732,16.11,0.0
+has_screen_sharing_app,Active Screen-Sharing App,692,15.23,0.0

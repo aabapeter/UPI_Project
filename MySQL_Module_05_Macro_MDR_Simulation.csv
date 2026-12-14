@@ -1,0 +1,4 @@
+Scenario_ID,Scenario_Name,Proj_2027_P2M_Volume_Cr,Proj_2027_P2M_Value_Cr,Exempt_P2M_Volume_Cr,Eligible_P2M_Volume_Cr,Eligible_P2M_Value_Cr,Standard_Sector_MDR_Cr,Essential_Flat_MDR_Cr,Capital_Market_MDR_Cr,Total_2027_Merchant_MDR_Cr,Inclusion_Fund_5pct_Cr,Acquirer_Bank_Pool_95pct_Cr,Infra_Cost_Recovery_Pct,Blended_MDR_Total_P2M_Pct,Effective_MDR_Eligible_Pool_Pct
+SCN_01_LOW,Conservative (Low Exposure),20682.96,12482195.7,20021.1,661.85,2995726.97,6854.22,827.32,52.72,7734.27,386.71,7347.55,38.67,0.062,0.2582
+SCN_02_BASE,Base Case (Benchmark),21396.16,12908937.43,20540.32,855.85,3679047.17,9271.2,855.85,66.22,10193.27,509.66,9683.6,50.97,0.079,0.2771
+SCN_03_HIGH,Aggressive (High Ticket Shift),22109.37,13335679.17,21048.12,1061.25,4400774.12,12146.14,795.94,80.97,13023.05,651.15,12371.9,65.12,0.0977,0.2959
